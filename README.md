@@ -1,0 +1,2 @@
+# Supply_Chain_Risk_Management_and_Resilience_Optimization
+An interactive Streamlit-based decision-support platform for supply chain risk assessment and resilience analysis. Uses Monte Carlo simulation to evaluate supplier and logistics disruptions, inventory vulnerabilities, shortage risks, financial exposure, and alternative resilience strategies through quantitative analytics and visualizations.
