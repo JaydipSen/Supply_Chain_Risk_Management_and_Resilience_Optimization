@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+matplotlib
+pulp==3.3.2
+networkx
