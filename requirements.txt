@@ -1,6 +1,7 @@
-streamlit
-pandas
-numpy
+streamlit>=1.40,<2
+numpy>=1.26
+pandas>=2.0
+plotly>=5.20
 matplotlib
-PuLP
 networkx
+PuLP==2.9.0
